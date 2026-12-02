@@ -1,9 +1,9 @@
 {
   "artifact": "app_embedded.html",
-  "sha256": "4b3afb0ac2bd261d73efd2a3de3cb6c29100445f3ae143296ebbe7fa4f869a5e",
-  "bytes": 327677,
+  "sha256": "7b5d77615b27c49402180a322fad8c3ce7fb584c241932adaf76a44538b0211e",
+  "bytes": 147826,
   "hce_version": "90",
   "builder": "scripts/build-embedded.js",
-  "source_commit": "c43dc44ef1352843fd25024b81b7ecde18a6c8f5",
-  "built_utc": "2026-11-23T05:35:56.315Z"
+  "source_commit": "9fd738281ffc576c71c831430abe6f48d354b1bb",
+  "built_utc": "2026-12-02T18:07:49.959Z"
 }
