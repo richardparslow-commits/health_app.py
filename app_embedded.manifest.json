@@ -4,6 +4,6 @@
   "bytes": 147826,
   "hce_version": "90",
   "builder": "scripts/build-embedded.js",
-  "source_commit": "4be5ece4483ecd6f90fc712e52ad8fc09595e292",
-  "built_utc": "2026-12-20T21:10:52.578Z"
+  "source_commit": "6c68cf52b85a9ae4ec48bafc3f1317d8e4708f6c",
+  "built_utc": "2026-12-20T22:10:31.485Z"
 }
